@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-SAFG080205HSPNLVA7
+SAFG080205HSPNLVA7
